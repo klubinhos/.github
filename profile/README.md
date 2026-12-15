@@ -25,4 +25,8 @@ O Klubinhos é uma rede social gratuita para clubes de leitura. Nosso objetivo �
 
 ## Quem faz
 
-O Klubinhos nasceu como Trabalho de Conclusão de Curso de Análise e Desenvolvimento de Sistemas e hoje é mantido, de forma independente, por um grupo de amigos: André Luiz Nery, Thalita Bispo e Kaua Duarte.
+O Klubinhos nasceu como Trabalho de Conclusão de Curso de Análise e Desenvolvimento de Sistemas e hoje é mantido, de forma independente, por um grupo de amigos:
+
+- André Luiz Nery ([@andreneery](https://github.com/andreneery))
+- Thalita Bispo ([@ThalitaBispo](https://github.com/ThalitaBispo))
+- Kaua Duarte ([@kauasduarte](https://github.com/kauasduarte))
